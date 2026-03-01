@@ -1,12 +1,1 @@
-<svg width="13" height="14" viewBox="0 0 13 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-<circle cx="11.9166" cy="1.58333" r="1.08333" fill="white"/>
-<circle cx="8.3055" cy="1.58333" r="1.08333" fill="white"/>
-<circle cx="1.08333" cy="1.58333" r="1.08333" fill="white"/>
-<circle cx="4.69442" cy="1.58333" r="1.08333" fill="white"/>
-<circle cx="8.3055" cy="5.19442" r="1.08333" fill="white"/>
-<circle cx="1.08333" cy="5.19442" r="1.08333" fill="white"/>
-<rect x="3.61108" y="4.47223" width="2.16667" height="9.02778" rx="1.08333" fill="white"/>
-<rect x="10.8333" y="4.47223" width="2.16667" height="9.02778" rx="1.08333" fill="white"/>
-<rect x="7.22217" y="7.72223" width="2.16667" height="5.77778" rx="1.08333" fill="white"/>
-<rect y="7.72223" width="2.16667" height="5.77778" rx="1.08333" fill="white"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="13" height="14" fill="none" viewBox="0 0 13 14"><circle cx="11.917" cy="1.583" r="1.083" fill="#fff"/><circle cx="8.306" cy="1.583" r="1.083" fill="#fff"/><circle cx="1.083" cy="1.583" r="1.083" fill="#fff"/><circle cx="4.694" cy="1.583" r="1.083" fill="#fff"/><circle cx="8.306" cy="5.194" r="1.083" fill="#fff"/><circle cx="1.083" cy="5.194" r="1.083" fill="#fff"/><rect width="2.167" height="9.028" x="3.611" y="4.472" fill="#fff" rx="1.083"/><rect width="2.167" height="9.028" x="10.833" y="4.472" fill="#fff" rx="1.083"/><rect width="2.167" height="5.778" x="7.222" y="7.722" fill="#fff" rx="1.083"/><rect width="2.167" height="5.778" y="7.722" fill="#fff" rx="1.083"/></svg>
